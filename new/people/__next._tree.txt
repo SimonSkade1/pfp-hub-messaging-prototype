@@ -1,0 +1,7 @@
+:HL["/pfp-hub-messaging-prototype/_next/static/chunks/3cxfz_y55y88u.css","style"]
+:HL["/pfp-hub-messaging-prototype/_next/static/media/schibsted_grotesk-s.p.1n5gamcxs9g-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/pfp-hub-messaging-prototype/_next/static/media/source_serif_4-s.p.3_g1pg7bqcyap.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"page","t":"oc","k":"people","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"state","t":"d","k":"new","s":["fonts","pages.json"]},"h":196704,"c":"$Q2"}]]
+0:{"b":"V7NpFd-5YtVVYTvK0fWZ_","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
